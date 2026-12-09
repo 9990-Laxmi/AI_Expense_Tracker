@@ -39,13 +39,6 @@ Open the Local URL printed in the terminal (usually http://localhost:8501).
 - Statistical high-spend anomaly flags (needs at least 5 expense records)
 - Simple linear trend forecast (needs at least 2 months with expenses)
 
-## Important limitations
-- This is a portfolio/learning project, not regulated financial advice.
-- The classifier and forecast require real user data. With little data, predictions are unavailable or unreliable.
-- The anomaly detector flags unusually large values statistically; it does not detect fraud.
-- The spending bands are descriptive buckets, not a trained clustering model.
-- Data is stored in `expenses.db` beside the app. Back it up before deleting or moving the project.
-
 ## Project structure
 ```text
 ai_expense_tracker/
